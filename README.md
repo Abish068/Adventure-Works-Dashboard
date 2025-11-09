@@ -28,4 +28,4 @@ Udemy Power BI course
 
 
 ## 🌐 Connect with me
-[LinkedIn Profile Link]
+https://www.linkedin.com/feed/update/urn:li:activity:7393288049411092480/
